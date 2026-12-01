@@ -41,7 +41,7 @@ See **[petra-stdlib](https://github.com/petracode-labs/petra-stdlib)**.
 <dependency>
     <groupId>com.cognitionbox.petra.stdlib</groupId>
     <artifactId>petra-stdlib</artifactId>
-    <version>0.0.2</version>
+    <version>0.0.24</version>
 </dependency>
 ```
 
@@ -52,7 +52,7 @@ In order to successfully compile the project you will need to remove the followi
 <dependency>
    <groupId>com.cognitionbox.petra</groupId>
    <artifactId>petra-verifier</artifactId>
-   <version>0.2.8-SNAPSHOT</version>
+   <version>0.2.91-SNAPSHOT</version>
  </dependency>
 ```
 
